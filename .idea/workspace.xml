@@ -6,6 +6,12 @@
   <component name="ChangeListManager">
     <list default="true" id="eef14dff-81ac-459d-989c-3de3901f26c0" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/austin.html" beforeDir="false" afterPath="$PROJECT_DIR$/austin.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/contact.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/styles.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dallas.html" beforeDir="false" afterPath="$PROJECT_DIR$/dallas.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/houston.html" beforeDir="false" afterPath="$PROJECT_DIR$/houston.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,6 +59,8 @@
   "keyToString": {
     "DefaultHtmlFileTemplate": "HTML File",
     "JavaScript Debug.austin.html.executor": "Run",
+    "JavaScript Debug.contact.html.executor": "Run",
+    "JavaScript Debug.dallas.html.executor": "Run",
     "JavaScript Debug.houston.html.executor": "Run",
     "JavaScript Debug.index.html.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -99,7 +107,7 @@
       <workItem from="1746743092047" duration="2056000" />
       <workItem from="1746745532232" duration="48000" />
       <workItem from="1746883335096" duration="2369000" />
-      <workItem from="1746886177344" duration="2188000" />
+      <workItem from="1746886177344" duration="9334000" />
     </task>
     <servers />
   </component>

@@ -1,0 +1,226 @@
+/* Global Reset and Font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FAF3E0;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #002868;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#main-header {
+    font-size: 2rem;
+}
+
+/* Navigation */
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    background-color: #8B0000;
+    padding: 10px 0;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+nav ul li a:hover {
+    background-color: #CC5500;
+    color: white;
+}
+
+/* Section (Main Content) */
+section {
+    background-color: #FAF3E0;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 960px;
+}
+
+/* Aside (Sidebar) */
+aside {
+    background-color: #D2B48C;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 960px;
+    border-left: 5px solid #8B0000;
+}
+
+/* Footer */
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+/* Tables */
+table {
+    width: 50%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+    color: #333;
+}
+
+th {
+    background-color: #8B0000;  /* Dark red */
+    color: white;
+    padding: 12px 16px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #FAF3E0;  /* Light tan */
+}
+
+tr:hover {
+    background-color: #f1e0d6;  /* Slightly darker tan */
+}
+
+
+/* Image with Caption */
+figure {
+    text-align: center;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+figcaption {
+    font-style: italic;
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 5px;
+}
+
+/* Highlight Example */
+.highlight {
+    background-color: #ffffcc;
+    font-weight: bold;
+}
+
+/* Absolute + Relative Examples (optional) */
+.absolute-box {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #ffd;
+    padding: 10px;
+    border: 1px solid #aaa;
+}
+
+.relative-box {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background-color: #eef;
+    padding: 10px;
+    border: 1px solid #999;
+}
+
+/*Order List*/
+ol {
+    max-width: 800px;
+    margin: 20px auto;
+    padding-left: 40px;
+    background-color: #fff;
+    border-left: 6px solid #8B0000;
+    border-radius: 8px;
+    padding: 20px 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+ol li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    position: relative;
+    padding-left: 10px;
+}
+
+ol li::marker {
+    font-weight: bold;
+    color: #CC5500; /* Burnt orange */
+}
+
+/*Form*/
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #8B0000;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #CC5500;
+}
+
+/*Austin image*/
+.city-image-austin {
+    max-width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+
+
